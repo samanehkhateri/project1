@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class v9 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.println("enter number: ");
+        int n = input.nextInt();
+        int p=1;
+        int s=0;
+        while(n>0){
+            s=s+(n%2)*p;
+            p=p*10;
+            n=n/2;
+        }
+        System.out.print(s);
+    }
+}
